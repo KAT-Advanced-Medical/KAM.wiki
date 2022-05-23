@@ -32,7 +32,7 @@
 
 ## Important/Useful Information
 * hemtt pulls the version from `addons/main/script_version.hpp`
-* `powershell -Command Remove-Item './addons/*' -Recurse -Include *.sqfc` can delete every sqfc file in the addons folder. You need to run it everytime before you build a new release!
+* `powershell -Command Remove-Item './addons/*' -Recurse -Include *.sqfc` can delete every .sqfc file in the addons folder. You need to run it everytime before you build a new release!
 
 # Feedback
 * This isn't a very professional tutorial. So you need some technical background to get it work. If there is anything we can optimize in this tutorial, then let us know on our [Discord](https://discord.gg/TDJyBmc)
