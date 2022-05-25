@@ -1,4 +1,4 @@
-This page will give you a few lines of code to set exact injuries to your patients(These are also available as Zeus Modules). If you want to give someone some KAT Injury or something else, put one of these snippets inside the unit init field or change this to some variable name which will said unit have publicly assigned and execute it:
+This page will give you a few lines of code to set exact injuries to your patients(These are also available as Zeus Modules). If you want to give someone some KAM Injury or something else, put one of these snippets inside the unit init field or change this to some variable name which will said unit have publicly assigned and execute it:
 
 **For Obstruction:**
 ```sqf
