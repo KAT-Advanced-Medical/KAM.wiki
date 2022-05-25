@@ -7,7 +7,7 @@ Is an airway item that is used to save airways. It clears airway obstructions.
 ### Conditions
 In order to use it, the patient has to be unconscious. If the guedel tube has been inserted and the patient awakes, it will get removed. Also, you can adjust in addon options which medical level is required for the medic in order to use it. The default setting allows everyone to use it.
 ### Usage 
-In the medical menu, you have to select the head and then airway management and then use it.
+You have to select patient head, then airway management and then use Guedel Tube.
 
 ## KingLT
 Description
