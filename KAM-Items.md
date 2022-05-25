@@ -3,11 +3,11 @@ On this page, we will describe each item. We will be using the patient and medic
 # **Airway**
 
 ## Guedel tube ![guedel](https://user-images.githubusercontent.com/55753928/170226726-46df8811-1a32-4a4f-8bf2-021935e5b96d.png)
-Is an airway item that is used to save airways. It clears airway obstructions.
+Is an airway item that is used to save airways. It clears airway obstructions. It is a one-time use item.
 ### Conditions
 In order to use it, the patient has to be unconscious. If the guedel tube has been inserted and the patient awakes, it will get removed. Also, you can adjust in addon options which medical level is required for the medic in order to use it. The default setting allows everyone to use it.
 ### Usage 
-You have to select patient head, then airway management and then use Guedel Tube. It is a one-time use item.
+Head->Airway managmenet tab -> Use Guedel Tube.
 
 ## KingLT
 Description
