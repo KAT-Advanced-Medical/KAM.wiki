@@ -3,7 +3,6 @@ On this page, we will describe each item. We will be using the patient and medic
 # Airway
 
 ## Guedel tube ![guedel](https://user-images.githubusercontent.com/55753928/170226726-46df8811-1a32-4a4f-8bf2-021935e5b96d.png)
-### Description
 A Guedel tube is an airway item that is used to save airways.
 ### Usage 
 In the medical menu, you have to select the head and then airway management and then use it.
