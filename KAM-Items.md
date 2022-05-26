@@ -38,4 +38,4 @@ Is an item used to measure the heart rate and SpO2 of the patient. There are no 
 ### Conditions
 The only condition is the medical level required for the medic in order to use. The default setting allows everyone to use it, but you can adjust it in addon options.
 ### Usage 
-Arm/Leg -> Examination tab -> Use Attach Pulse Oximeter.
+Arm/Leg -> Examination tab -> Attach Pulse Oximeter.
