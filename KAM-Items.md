@@ -83,7 +83,7 @@ Medic has to have enough space in their inventory. The patient has to have enoug
 Arm/Leg -> Advanced treatment tab -> Draw Blood (250/500ml).
 
 ## <img width="32" alt="bloodiv_ca" src="https://user-images.githubusercontent.com/55753928/170480672-3cfda28d-5288-4279-ab34-848793e77369.png"> KAT Blood
-Is a group of items containing blood groups as you might know from real life. Each blood group has different compatibility with other groups and mistreatment can lead to blood poisoning which can be treated by Painkillers(Tylenol). You can take a look at this cheat sheet(WIP LINK) to see which blood group is compatible with which one.
+Is a group of items containing blood groups as you might know from real life. Each blood group has different compatibility with other groups and mistreatment can lead to blood poisoning which can be treated by Painkillers(Tylenol). You can take a look at this [cheat sheet](https://github.com/Tomcat-SG/KAM/wiki/KAM-Items#-blood-groups-cheat-sheet) to see which blood group is compatible with which one.
 ### Conditions
 Same as normal ACE Blood. You can set in addon options whether or not you want to require inserted IV/IO in order to use it, but in the default setting it is not required.
 ### Usage
