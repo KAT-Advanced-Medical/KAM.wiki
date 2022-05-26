@@ -22,3 +22,20 @@ Is an item used for cleaning airway. Once used, it removes obstruction and occlu
 In order to use it, the patient has to be unconscious. Also, you can adjust in addon options which medical level is required for the medic in order to use it. The default setting allows everyone to use it.
 ### Usage 
 Head -> Airway managemenet tab -> Use Accuvac.
+
+
+# **Breathing**
+
+## Chest Seal <img width="39" alt="chest-seal" src="https://user-images.githubusercontent.com/55753928/170453745-3bb9bf6d-f0c8-47ea-a23f-31c7f9f30b13.png">
+Is an item used to treat pneumothorax, tension pneumothorax and hemopneumothorax. It is a one-time use item. Also, you can set in addon options how much time the interaction will take.
+### Conditions
+The only condition is the medical level required for the medic in order to use. The default setting allows everyone to use it, but you can adjust it in addon options.
+### Usage 
+Torso -> Airway managemenet tab -> Use Chest Seal.
+
+## Pulse oximeter <img width="39" alt="Pulseoximeter" src="https://user-images.githubusercontent.com/55753928/170454298-04521992-d784-4c3a-8d54-fe62ed4f428d.png">
+Is an item used to measure the heart rate and SpO2 of the patient. There are no limits in terms of how many times you can use it - the item does not get consumed, but when used, it gets removed from the medic and virtually attached to the patient until it is manually removed. Also, you can set in addon options how much time the interaction will take.
+### Conditions
+The only condition is the medical level required for the medic in order to use. The default setting allows everyone to use it, but you can adjust it in addon options.
+### Usage 
+Arm/Leg -> Examination tab -> Use Attach Pulse Oximeter.
