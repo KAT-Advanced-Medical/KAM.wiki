@@ -69,8 +69,15 @@ Torso -> Advanced treatment tab -> Use AED.
 ## AED-X 
 AED-X is a better version of AED and it does what AED does + it can monitor HR(Heart rate), SpO2(Oxygen saturation), and BP(Blood pressure). You can connect it to the patient and it will make a beeping sound(which you can turn off via ace interaction or in addon options). It will be connected to that patient, so if he moves away too far from the medic, it will get disconnected. There are no limits in terms of how many times you can use it - the item does not get consumed, but when used, it gets removed from the medic and virtually attached to the patient until it is removed. Also, you can set in addon options how much time the interaction will take and what is the success chance of the "shock".
 ### Conditions
-Patient cannot have already an active AED-X attached. As for the "shock", the patient cannot be actively CPRed. Also, you can adjust in addon options which medical level is required for the medic in order to use it. The default setting allows everyone to use it.
+The patient cannot have already an active AED-X attached. As for the "shock", the patient cannot be actively CPRed. Also, you can adjust in addon options which medical level is required for the medic in order to use it. The default setting allows everyone to use it.
 ### Usage
 Depending on which action you want to use:
 Torso -> Advanced treatment tab -> Attach monitor.
 Torso -> Advanced treatment tab -> Use AED-X.
+
+## Field Blood Transfusion Kit 
+Is an item that allows you to draw blood from the patient. It will give you the blood from the same blood group as the patient.
+### Conditions
+Medic has to have enough space in their inventory. The patient has to have enough blood volume - 3.6 liters is set in default. You can adjust this value in addon options. 
+### Usage
+Arm/Leg -> Advanced treatment tab -> Draw Blood (250/500ml).
