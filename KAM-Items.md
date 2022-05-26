@@ -3,14 +3,14 @@ On this page, we will describe each item. We will be using the patient and medic
 # **Airway**
 
 ## <img width="40" alt="guedel" src="https://user-images.githubusercontent.com/55753928/170451341-d5e5a7b9-4ff1-450f-89d2-e3d2c3dcf668.png"> Guedel tube 
-Is an airway item that is used to save airways. It clears airway obstructions. It is a one-time use item. Also, you can set in addon options how much time the interaction will take.
+Is an airway item that is used to support airways. It clears airway obstructions, but occlusions can still happen. It is a one-time use item. Also, you can set in addon options how much time the interaction will take.
 ### Conditions
 In order to use it, the patient has to be unconscious. The patient cannot have occlusion, so you have to clear it before using it. If the guedel tube is inserted and the patient awakes, it will be removed. Also, you can adjust in addon options which medical level is required for the medic in order to use it. The default setting allows everyone to use it.
 ### Usage 
 Head -> Airway management tab -> Use Guedel Tube.
 
 ## <img width="31" alt="kinglt" src="https://user-images.githubusercontent.com/55753928/170451433-369bb626-ba0d-40bf-b768-72139f4201e9.PNG"> KingLT 
-Is an airway item that is used to save airways completely. Once inserted, it prevents occlusions from happening. It is a one-time use item. Also, you can set in addon options how much time the interaction will take.
+Is an airway item that is used to save airways completely. Once inserted, it clears obstructions and prevents occlusions from happening. It is a one-time use item. Also, you can set in addon options how much time the interaction will take.
 ### Conditions
 In order to use it, the patient has to be unconscious. The patient cannot have occlusion, so you have to clear it before using it. If the KingLT tube is inserted and the patient awakes, it will be removed. Also, you can adjust in addon options which medical level is required for the medic in order to use it. The default setting allows everyone to use it.
 ### Usage 
