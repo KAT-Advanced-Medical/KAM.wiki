@@ -54,4 +54,6 @@ Is an item that allows you to auscultate lung sounds, meaning you can determine 
 ### Conditions
 None.
 ### Usage 
+![steth](https://user-images.githubusercontent.com/55753928/170463656-f5685494-3661-4451-a6c4-f668438906d5.png)
+
 Torso -> Airway management tab -> Auscultate Lung Sounds.
