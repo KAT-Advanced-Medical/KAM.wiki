@@ -66,7 +66,7 @@ In order to use it, the patient has to be unconscious and cannot be actively CPR
 ### Usage
 Torso -> Advanced treatment tab -> Use AED.
 
-## <img width="32" alt="x-series" src="https://user-images.githubusercontent.com/55753928/170477066-52159da2-5cb5-4ff6-9d8f-ef2c5fce7920.png"> AED-X 
+## <img width="32" alt="x-series" src="https://user-images.githubusercontent.com/55753928/170477256-dfc9a3ee-751a-4267-91ed-742110abc430.png"> AED-X 
 AED-X is a better version of AED and it does what AED does + it can monitor HR(Heart rate), SpO2(Oxygen saturation), and BP(Blood pressure). You can connect it to the patient and it will make a beeping sound(which you can turn off via ace interaction or in addon options). It will be connected to that patient, so if he moves away too far from the medic, it will get disconnected. There are no limits in terms of how many times you can use it - the item does not get consumed, but when used, it gets removed from the medic and virtually attached to the patient until it is removed. Also, you can set in addon options how much time the interaction will take and what is the success chance of the "shock".
 ### Conditions
 The patient cannot have already an active AED-X attached. As for the "shock", the patient cannot be actively CPRed. Also, you can adjust in addon options which medical level is required for the medic in order to use it. The default setting allows everyone to use it.
