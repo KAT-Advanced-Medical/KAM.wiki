@@ -90,7 +90,7 @@ Same as normal ACE Blood. You can set in addon options whether or not you want t
 Same as normal ACE Blood.
 
 
-## <img width="32" alt="icon_painkillers" src="https://user-images.githubusercontent.com/55753928/170480198-642af894-ac6c-4046-bc6a-8734a3aa4eb8.png"> Blood groups cheat sheet
+## <img width="32" alt="crosspanelSmall" src="https://user-images.githubusercontent.com/55753928/170481776-b4ec3b29-bd26-4a25-8300-42bf1ca09480.png"> Blood groups cheat sheet
 Nice cheat sheet to help you see which blood group is compatible with which one. Here is also the picture of how it looks like in-game:
 
 <img width="256" alt="crosspanel" src="https://user-images.githubusercontent.com/55753928/170481452-f02dd875-5cbd-4441-b593-af7b303be889.png">
