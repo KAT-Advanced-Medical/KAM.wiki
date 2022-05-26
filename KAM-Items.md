@@ -89,7 +89,7 @@ Same as normal ACE Blood. You can set in addon options whether or not you want t
 ### Usage
 Same as normal ACE Blood.
 
-## ![icon_painkillers](https://user-images.githubusercontent.com/55753928/170480092-f03c5121-a40f-44df-82de-7205b4b338ca.png) Painkillers(Tylenol)
+## <img width="32" alt="icon_painkillers" src="https://user-images.githubusercontent.com/55753928/170480198-642af894-ac6c-4046-bc6a-8734a3aa4eb8.png"> Painkillers(Tylenol)
 Are primarily used to suppress pain. Each item has 10 uses. Secondary use is to treat blood poisoning.
 ### Conditions
 None.
