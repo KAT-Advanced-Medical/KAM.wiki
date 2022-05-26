@@ -82,12 +82,23 @@ Medic has to have enough space in their inventory. The patient has to have enoug
 ### Usage
 Arm/Leg -> Advanced treatment tab -> Draw Blood (250/500ml).
 
-## <img width="32" alt="bloodiv_ca" src="https://user-images.githubusercontent.com/55753928/170480569-807012e5-63eb-44b1-98d3-fbc9567a962f.png"> KAT Blood
+## <img width="32" alt="bloodiv_ca" src="https://user-images.githubusercontent.com/55753928/170480672-3cfda28d-5288-4279-ab34-848793e77369.png"> KAT Blood
 Is a group of items containing blood groups as you might know from real life. Each blood group has different compatibility with other groups and mistreatment can lead to blood poisoning which can be treated by Painkillers(Tylenol). You can take a look at this cheat sheet(WIP LINK) to see which blood group is compatible with which one.
 ### Conditions
 Same as normal ACE Blood. You can set in addon options whether or not you want to require inserted IV/IO in order to use it, but in the default setting it is not required.
 ### Usage
 Same as normal ACE Blood.
+
+
+## <img width="32" alt="icon_painkillers" src="https://user-images.githubusercontent.com/55753928/170480198-642af894-ac6c-4046-bc6a-8734a3aa4eb8.png"> Blood groups cheat sheet
+Nice cheat sheet to help you see which blood group is compatible with which one. Here is also the picture of how it looks like in-game:
+
+<img width="256" alt="crosspanel" src="https://user-images.githubusercontent.com/55753928/170481452-f02dd875-5cbd-4441-b593-af7b303be889.png">
+
+### Conditions
+None.
+### Usage
+ACE interaction to yourself -> Open blood groups cheat sheet
 
 ## <img width="32" alt="icon_painkillers" src="https://user-images.githubusercontent.com/55753928/170480198-642af894-ac6c-4046-bc6a-8734a3aa4eb8.png"> Painkillers(Tylenol)
 Are primarily used to suppress pain. Each item has 10 uses. Secondary use is to treat blood poisoning.
