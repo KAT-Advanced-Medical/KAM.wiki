@@ -32,7 +32,9 @@ Is an item used to treat tension pneumothorax and hemopneumothorax. It is a one-
 The only condition is the medical level required for the medic in order to use. The default setting allows everyone to use it, but you can adjust it in addon options.
 ### Usage
 Depending on which injury you want to treat: 
+
 Torso -> Airway management tab -> Needle Decompression.
+
 Torso -> Airway management tab -> Drain Fluid.
 
 ## <img width="39" alt="chest-seal" src="https://user-images.githubusercontent.com/55753928/170453745-3bb9bf6d-f0c8-47ea-a23f-31c7f9f30b13.png"> Chest Seal 
@@ -72,7 +74,9 @@ AED-X is a better version of AED and it does what AED does + it can monitor HR(H
 The patient cannot have already an active AED-X attached. As for the "shock", the patient cannot be actively CPRed. Also, you can adjust in addon options which medical level is required for the medic in order to use it. The default setting allows everyone to use it.
 ### Usage
 Depending on which action you want to use:
+
 Torso -> Advanced treatment tab -> Attach monitor.
+
 Torso -> Advanced treatment tab -> Use AED-X.
 
 ## <img width="36" alt="IVBag_blood_500ml_empty_ca" src="https://user-images.githubusercontent.com/55753928/170477029-e2a6d082-237f-4545-a0fb-192f4fa6efca.png"> Field Blood Transfusion Kit
