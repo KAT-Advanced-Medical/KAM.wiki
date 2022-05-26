@@ -17,7 +17,7 @@ In order to use it, the patient has to be unconscious. The patient cannot have o
 Head -> Airway management tab -> Use KingLT.
 
 ## <img width="43" alt="accuvac" src="https://user-images.githubusercontent.com/55753928/170451476-a9a10597-f29d-410a-872a-6b2139ec4e52.PNG"> Accuvac 
-Is an item used for cleaning airway. Once used, it removes obstruction and occlusion. There are no limits in terms of how many times you can use it - the item does not get consumed. Also, you can set in addon options how much time the interaction will take.
+Is an item used for cleaning airway. Once used, it removes occlusion with 100% chance. There are no limits in terms of how many times you can use it - the item does not get consumed. Also, you can set in addon options how much time the interaction will take.
 ### Conditions
 In order to use it, the patient has to be unconscious. Also, you can adjust in addon options which medical level is required for the medic in order to use it. The default setting allows everyone to use it.
 ### Usage 
