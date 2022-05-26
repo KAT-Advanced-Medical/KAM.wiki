@@ -40,7 +40,7 @@ The only condition is the medical level required for the medic in order to use. 
 ### Usage 
 Arm/Leg -> Examination tab -> Attach Pulse Oximeter.
 
-## Stethoscope <img width="36" alt="steth" src="https://user-images.githubusercontent.com/55753928/170459307-aac8ca83-f7bc-49dc-bafe-df7fbe36d7fa.png">
+## Stethoscope ![steth](https://user-images.githubusercontent.com/55753928/170459841-4a562936-0c3d-4d48-a4b1-996ed4c76f9b.jpg)
 Is an item that allows you to auscultate lung sounds, meaning you can determine if the patient has pneumothorax or some variant of it. When a patient has a pneumothorax, you can either hear short breaths or no breaths at all. If the patient has tension pneumothorax, sounds can be exactly the same(In the current state - will be updated in the future), so in order to diagnose it, you first have to treat the patient with a chest seal and then listen again to hear the sound. If the patient has hemopneumothorax, you can hear very different sounds, usually, like he would have some fluid inside, sorta rattle sound. The stethoscope works independently on whether or not hardcore modes are enabled.
 ### Conditions
 None.
