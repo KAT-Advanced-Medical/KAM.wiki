@@ -114,3 +114,77 @@ Are primarily used to suppress pain. Each item has 10 uses. Secondary use is to 
 None.
 ### Usage
 Head -> Advanced treatment tab -> Take Painkillers.
+
+
+# **Pharmacy**
+
+## Ammonium Carbonate
+Smelling salts are used to revive a patient from unconsciousness. If used, instantly runs a wakeup check if the patient's HR is high enough.
+Can be disabled in settings for units that want a more realistic medical experience.
+### Conditions
+The patient has to be unconscious and his HR has to be stable.
+### Usage
+Head -> Medication -> Use Ammonium Carbonate.
+
+## 16g IV (intravenous) Needle
+Allows you to administer intravenous medication and fluid to patients. In default settings, it is a single-use item, but you can set whether or not IV needles are reusable, whether or not they will fall out on their own, and if so, how long. You can set the time to establish an IV line in settings.
+### Conditions
+Requires the limb in question to be relatively undamaged. If it is a deep yellow or deep blue, it is too damaged to run an IV line too. Also, you can adjust in addon options which medical level is required for the medic in order to use it. The default setting allows everyone to use it.
+### Usage
+Limb -> Advanced treatment tab -> Estabilish IV.
+
+## FAST IO (intraosseous) Needle
+Allows you to administer intravenous medication and fluid to patients. In default settings, it is a single-use item, but you can set whether or not IO needles are reusable, whether or not they will fall out on their own, and if so, how long. However, it causes extreme pain when applied, so it is advised that you only use it as a last resort alternative to an IV. You can set the time to establish an IO line in settings.
+### Conditions
+You can adjust in addon options which medical level is required for the medic in order to use it. The default setting allows everyone to use it.
+### Usage
+Torso -> Advanced treatment tab -> Estabilish IO.
+
+## Amiodarone
+Powerful anti-arrhythmic used to increase the success chance of defibrillation. Only increases the chance in patients with shockable rhythms(i.e. V-fib/PVT), will have no effect on patients with asystolic heart rhythms. It is the most powerful anti-arrhythmic in the game, however, it has the downside of having a roughly 1 in 3 chance of giving a patient post-arrest bradycardia. As such, it is not recommended that you give patients more than one dose of amiodarone.
+### Conditions
+The patient and the targeted Limb/Torso has to have IV/IO inserted. You can adjust in addon options which medical level is required for the medic in order to use it. The default setting allows everyone to use it.
+### Usage
+Limb/Torso with IV/IO inserted -> Medication tab -> Push Amiodarone.
+
+## Lidocaine
+While commonly used in real life as an anesthetic, in KAT Lidocaine is used for the other role it commonly takes in real life, an anti-arrhythmic. It is not as powerful as amiodarone, however, it also has a lessened chance of giving a patient post-arrest bradycardia. As such, it is recommended that you give this to patients when amiodarone proves to not be enough.
+### Conditions
+The patient and the targeted Limb/Torso has to have IV/IO inserted. You can adjust in addon options which medical level is required for the medic in order to use it. The default setting allows everyone to use it.
+### Usage
+Limb/Torso with IV/IO inserted -> Medication tab -> Push Lidocaine.
+
+## Atropine
+Used to treat post-arrest bradycardia. Only removes the bradycardia, has no other effect on the body (yet).
+### Conditions
+The patient and the targeted Limb/Torso has to have IV/IO inserted. You can adjust in addon options which medical level is required for the medic in order to use it. The default setting allows everyone to use it.
+### Usage
+Limb/Torso with IV/IO inserted -> Medication tab -> Push Atropine.
+
+## Nitroglycerine
+Vasodilator. Decreases the patient's blood pressure.
+### Conditions
+The patient and the targeted Limb/Torso has to have IV/IO inserted. You can adjust in addon options which medical level is required for the medic in order to use it. The default setting allows everyone to use it.
+### Usage
+Limb/Torso with IV/IO inserted -> Medication tab -> Push Nitroglycerine.
+
+## Norepinephrine
+Vasoconstrictor. Increases the patient's blood pressure slightly.
+### Conditions
+The patient and the targeted Limb/Torso has to have IV/IO inserted. You can adjust in addon options which medical level is required for the medic in order to use it. The default setting allows everyone to use it.
+### Usage
+Limb/Torso with IV/IO inserted -> Medication tab -> Push Norepinephrine.
+
+## Phenylephrine
+Powerful vasoconstrictor. Increases the patient's blood pressure more than norepinephrine. Has a side effect of causing reflexive bradycardia, where the patient's heart rate will decrease for several minutes after administration.
+### Conditions
+The patient and the targeted Limb/Torso has to have IV/IO inserted. You can adjust in addon options which medical level is required for the medic in order to use it. The default setting allows everyone to use it.
+### Usage
+Limb/Torso with IV/IO inserted -> Medication tab -> Push Phenylephrine.
+
+## Tranexamic Acid (TXA)
+Powerful antifibrinolytic designed to help prevent the breakdown of clots and promote clotting. Clots wounds automatically for several minutes after administration. Administering more than three units within a ten-minute time frame will cause an overdose. Able to be disabled from the menu for units that feel it's unbalanced/want a more realistic experience.
+### Conditions
+The patient and the targeted Limb/Torso has to have IV/IO inserted. You can adjust in addon options which medical level is required for the medic in order to use it. The default setting allows everyone to use it.
+### Usage
+Limb/Torso with IV/IO inserted -> Medication tab -> Push Tranexamic Acid (TXA).
