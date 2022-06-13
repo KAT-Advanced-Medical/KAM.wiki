@@ -118,6 +118,13 @@ Head -> Advanced treatment tab -> Take Painkillers.
 
 # **Pharmacy**
 
+## Naloxone
+Commonly sold in the US as "Narcan". Used to treat morphine overdose. One unit of naloxone undoes the affects of one unit of morphine. So if someone took one morphine over the lethal limit, then only one unit of naloxone is needed. If someone took two units of morphine over the lethal limit, then they will need two units of naloxone, etc.
+### Conditions
+None.
+### Usage
+Head -> Medication -> Use Naloxone.
+
 ## Ammonium Carbonate
 Smelling salts are used to revive a patient from unconsciousness. If used, instantly runs a wakeup check if the patient's HR is high enough.
 Can be disabled in settings for units that want a more realistic medical experience.
