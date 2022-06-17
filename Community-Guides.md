@@ -5,7 +5,7 @@
 
 **Guide From Will:** https://www.corpuscommunity.com/medical
 
-**Guide From YonV:** https://docs.google.com/document/d/1H-UDeFlVpADXUdnkDi8ddJrydL1zKl-TzSIojhJAHDg/edit?usp=sharing
+**Guide From YonV:**  https://www.arma.wiki/mos-trainings/medic
 
 **Guide from Beviin Skirata:** https://docs.google.com/document/d/1im_0PRooqDekl1GzzdR9Po46ZtHXBMuw-i9MDWbr1m4/edit?usp=drivesdk
 
