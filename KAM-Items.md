@@ -116,6 +116,29 @@ None.
 Head -> Advanced treatment tab -> Take Painkillers.
 
 
+# **Misc**
+## ![helistretcher](https://user-images.githubusercontent.com/55753928/175348684-41803282-7562-41eb-8ddb-2e3a22a67c61.png) Stretcher
+Useful tool how to transport patients. You can find backpack containing stretcher in arsenal. Also you can spawn stretcher in editor or Zeus - both will work. 
+### Conditions
+None.
+### Usage
+Deploy it via context menu and then use it via ACE interactions.
+
+## ![helistretcher](https://user-images.githubusercontent.com/55753928/175348684-41803282-7562-41eb-8ddb-2e3a22a67c61.png) Helistretcher
+Useful tool how to transport patients. You can find helistretcher in arsenal. Also you can spawn stretcher in editor or Zeus - both will work. 
+### Conditions
+None.
+### Usage
+you have to look at the helicopter and be within close proximity. Afterwards open up your inventory and double-click on the Helistretcher item and then click on "Attach Helistretcher", which will attach it onto the helicopter. You can use it as "normal" stretcher. Stretcher can be used for lifting people up and moving them into the helicopter seat, rope length can be adjusted as well. Right now, interactions for rope controls are only displayed for the person that attached the stretcher, so I advise that pilots attach the stretcher beforehand in order to properly use it - hopefully we will "fix" it in the future update.
+
+## IV Stand
+Allows you to give patients infusions from the stand.
+### Conditions
+None.
+### Usage
+Deploy it via context menu and then use it via ACE interactions.
+
+
 # **Pharmacy**
 
 ## <img width="32" alt="icon_Naloxone" src="https://user-images.githubusercontent.com/55753928/174279193-fb9e9d01-e572-4561-b972-f085b8703ff1.png"> Naloxone
