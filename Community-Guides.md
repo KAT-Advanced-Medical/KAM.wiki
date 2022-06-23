@@ -11,4 +11,4 @@
 
 **Guide from Shourob B.:** https://docs.google.com/document/d/1HFzoA6vNKnpHsRA7oAac3-Tw1J7xFqq1D06ClyYCmxM
 
-**Guide from Filemon:** https://cdn.discordapp.com/attachments/893429945479618580/971772579281010728/Simple_KAT.pdf
+**Guide from Filemon:** https://docs.google.com/document/d/1hwmkEv9tjVVW-_rcS4ue6Gh11RwMHEU8
