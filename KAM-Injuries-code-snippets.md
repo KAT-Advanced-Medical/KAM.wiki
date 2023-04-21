@@ -7,27 +7,27 @@ _this setVariable ["kat_airway_obstruction", true, true];
 
 **For Occlusion:**
 ```sqf
-_this setVariable ["KAT_medical_airwayOccluded", true, true];
+_this setVariable ["kat_airway_occluded", true, true];
 ```
 
 **For Pneumothorax:**
 ```sqf
+_this setVariable ["kat_breathing_pneumothorax", true, true];
 [_this, 0.5] call ace_medical_status_fnc_adjustPainLevel;
 [_this] call kat_breathing_fnc_handleBreathing;
-_this setVariable ["KAT_medical_pneumothorax", true, true];
 ```
 
 **For Hemopneumothorax:**
 
 ```sqf
+_this setVariable ["kat_breathing_hemopneumothorax", true, true];
 [_this, 0.7] call ace_medical_status_fnc_adjustPainLevel;
 [_this] call kat_breathing_fnc_handleBreathing;
-_this setVariable ["KAT_medical_hemopneumothorax", true, true];
 ```
 
 **For Tension Pneumothorax:**
 ```sqf
+_this setVariable ["kat_breathing_tensionpneumothorax", true, true];
 [_this, 0.7] call ace_medical_status_fnc_adjustPainLevel;
 [_this] call kat_breathing_fnc_handleBreathing;
-_this setVariable ["KAT_medical_tensionpneumothorax", true, true];
 ```
