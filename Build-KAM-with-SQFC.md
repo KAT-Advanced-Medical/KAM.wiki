@@ -1,38 +1,44 @@
-# 1. Requirements
+## 1. Requirements
 * Arma 3
 * Arma 3 Tools (available on Steam)
-* new P-drive
 * Run Arma 3 and Arma 3 Tools directly from steam once to install registry entries (and again after every update)
-* Windows (Mac or Linux isnt supported yet)
-* [Python 3.x](https://www.python.org/)
-* [ACE3](https://github.com/acemod/ACE3/tree/master) local clone of the reository
-* [CBA](https://github.com/CBATeam/CBA_A3/tree/master) local clone of the reository
-* [KAM](https://github.com/Tomcat-SG/KAM) local clone of the reository
-* [HEMTT](https://github.com/BrettMayson/HEMTT)
-* [ArmaScriptCompiler](https://github.com/dedmen/ArmaScriptCompiler)
+* [Windows] PowerShell v3.0+ (pre-installed on Windows 8 or newer)
+* [ACE3](https://github.com/acemod/ACE3/tree/master) local clone of the repository
+* [CBA](https://github.com/CBATeam/CBA_A3/tree/master) local clone of the repository
+* [KAM](https://github.com/Tomcat-SG/KAM) local clone of the repository
+* [HEMTT](https://github.com/BrettMayson/HEMTT) (>=v1.3.2) in project root
 
-# How to - Step by Step
-1. Install [Python 3.x](https://www.python.org/). If you are not sure, if it is already installed, then you can check it in cmd using the command `python` or `py`. If it is installed, then it shows you the version of your python. Make sure you are running a 3.X version.
-2. Make a folder, which should be your new P-Drive
-3. Open A3Tools and register the path of your P-Drive (Path of the folder created in Step 2)
-4. Mount the P-Drive
-5. Extract Game Data (A3Tools -> Project Drive Management -> Extract Game Data -> Run). This may take a while. Pls wait until its done.
-6. Clone the repository of ACE3, CBA and KAT
-7. Copy the whole KAT Repo to your P-Drive
-8. Run the setup.py from ACE3 Repo
-9. Run the setup.py from the CBA Repo
-10. Run the setup.py from the KAT Repo
-11. Install HEMTT (Download the latest version/zip from github and double click the setup.exe)
-12. Download the latest ArmaScriptCompiler from github and copy the .exe file to your P-Drive and into the bin folder of your HEMTT installation
-13. Run Powershell in the folder P:\x\kat
-14. Use the command `hemtt build --release`. Now there should be a new folder in your P-Drive called releases. In there you can find the packed and signed .pbo files.
-15. Check that everything worked fine. Open a random .pbo file and check the functions folder. If there are for every .sqf file also .sqfc files, then everything was done right.
+## 2. Getting source code
+To actually get the KAM source code on your machine, it is recommended that you use Git. Tutorials for this are all around the web, and it allows you to track your changes and easily update your local copy.
 
-* Sometimes it is needed for some commands to run cmd or powershell as admin. So if something doesnt work with the normal user, then try it as admin.
+If you just want to create a quick and dirty build, you can also directly download the source code using the "Download ZIP" button on the front page of the GitHub repo.
 
-## Important/Useful Information
+## 3.Setup and building using HEMTT
+_Replace `hemtt` with `hemtt.exe` on Windows. P-drive is **not** required for HEMTT or file patching._
+### 3.1 Initial Setup
+Download [HEMTT](https://github.com/BrettMayson/HEMTT/releases/latest) and place the executable in project root (Windows and Linux - binarization supported only on Windows at this time).
+
+#### 3.1.1 File Patching Setup
+
+KAM comes pre-configured for testing with [file patching](#file-patching) using only CBA's and ACE's latest published version. You must subscribe to [CBA_A3](https://steamcommunity.com/workshop/filedetails/?id=450814997) and [ACE3] (https://steamcommunity.com/sharedfiles/filedetails/?id=463939057) on the Workshop.
+
+### 3.2 Creating a Development Build
+
+Run `$ hemtt dev` to build the mod for use with [file patching](#file-patching) (with links to the original addon folders) without binarization (faster and often not needed for development). This will populate the `.hemttout/dev` folder with unbinarized PBOs, with links back to the original addon folders. You cannot distribute this build to others.
+
+Run `$ hemtt launch` to run KAM with pre-configured file patching. _Uses `$ hemtt dev` before launching Arma._
+
+### 3.3 Creating a Test Build
+
+To create a development build to test changes or to debug something, run `$ hemtt build` in the root folder. This will populate the `.hemttout/build` folder with binarized PBOs. This type of build is meant for sharing, group testing, but not for release.
+
+### 3.4 Creating a Release Build
+
+To create a complete build that you can use without the source files, with full binarization and all optimizations, run `$ hemtt release` in the root folder. This will populate the `.hemttout/release` folder with binarized PBOs  and an archive in `releases` that you can redistribute. These handle like those of any other mod.
+
+## 4. Important/Useful Information
 * hemtt pulls the version from `addons/main/script_version.hpp`
-* `powershell -Command Remove-Item './addons/*' -Recurse -Include *.sqfc` can delete every .sqfc file in the addons folder. You need to run it everytime before you build a new release!
+* `powershell -Command Remove-Item './addons/*' -Recurse -Include *.sqfc` can delete every .sqfc file in the addons folder.
 
-# Feedback
+## 5. Feedback
 * This isn't a very professional tutorial. So you need some technical background to get it work. If there is anything we can optimize in this tutorial, then let us know on our [Discord](https://discord.gg/TDJyBmc)
