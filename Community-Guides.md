@@ -12,3 +12,5 @@
 **Guide from Shourob B.:** https://docs.google.com/document/d/1HFzoA6vNKnpHsRA7oAac3-Tw1J7xFqq1D06ClyYCmxM
 
 **Guide from Filemon:** https://docs.google.com/document/d/1hwmkEv9tjVVW-_rcS4ue6Gh11RwMHEU8
+
+**Guide from Fake Man Man:** https://steamcommunity.com/sharedfiles/filedetails/?id=2840172528
